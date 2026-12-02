@@ -2,7 +2,7 @@ from AccessControl.SecurityManagement import getSecurityManager
 from Acquisition import aq_chain
 from Acquisition import aq_inner
 from Acquisition import aq_parent
-from plone.app.i18n.locales.browser.selector import LanguageSelector
+from plone.app.layout.viewlets.common import LanguageSelectorViewlet as LanguageSelector
 from plone.app.multilingual.browser.selector import LanguageSelectorViewlet
 from plone.app.multilingual.interfaces import IExternalTranslationService
 from plone.app.multilingual.interfaces import ILanguageIndependentFolder

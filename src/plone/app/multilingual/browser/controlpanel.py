@@ -1,5 +1,5 @@
+from plone.app.layout.controlpanels.registry import ControlPanelFormWrapper
 from plone.app.multilingual.interfaces import IMultiLanguageExtraOptionsSchema
-from plone.app.registry.browser import controlpanel
 from plone.app.uuid.utils import uuidToObject
 from plone.base.interfaces import ILanguage
 from Products.CMFCore.utils import getToolByName
@@ -58,7 +58,7 @@ class LanguageControlPanelFormPAM(LanguageControlPanelForm):
         )
 
 
-class LanguageControlPanel(controlpanel.ControlPanelFormWrapper):
+class LanguageControlPanel(ControlPanelFormWrapper):
     form = LanguageControlPanelFormPAM
     index = ViewPageTemplateFile("templates/controlpanel.pt")
 

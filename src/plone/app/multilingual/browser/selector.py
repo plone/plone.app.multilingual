@@ -1,4 +1,4 @@
-from plone.app.i18n.locales.browser.selector import LanguageSelector
+from plone.app.layout.viewlets.common import LanguageSelectorViewlet as LanguageSelector
 from plone.app.multilingual.interfaces import ITG
 from plone.app.multilingual.interfaces import NOTG
 from plone.i18n.interfaces import ILanguageSchema
