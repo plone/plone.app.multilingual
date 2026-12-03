@@ -1,4 +1,4 @@
-from plone.app.i18n.locales.browser.selector import LanguageSelector
+from plone.app.layout.viewlets.common import LanguageSelectorViewlet as LanguageSelector
 from plone.app.multilingual import api
 from plone.app.multilingual.browser.helper_views import selector_view
 from plone.app.multilingual.browser.selector import addQuery

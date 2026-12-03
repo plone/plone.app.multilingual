@@ -12,7 +12,7 @@
   <plone:service
       method="GET"
       factory=".translation_services.TranslationServices"
-      for="Products.CMFPlone.interfaces.IPloneSiteRoot"
+      for="plone.base.interfaces.IPloneSiteRoot"
       permission="cmf.ModifyPortalContent"
       layer="..interfaces.IPloneAppMultilingualInstalled"
       name="@translation-services"
@@ -21,7 +21,7 @@
   <plone:service
       method="POST"
       factory=".translate_text.TranslateTextService"
-      for="Products.CMFPlone.interfaces.IPloneSiteRoot"
+      for="plone.base.interfaces.IPloneSiteRoot"
       permission="cmf.ModifyPortalContent"
       layer="..interfaces.IPloneAppMultilingualInstalled"
       name="@translate-text"

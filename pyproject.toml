@@ -43,7 +43,6 @@ dependencies = [
         "plone.app.contentmenu",
         "plone.app.dexterity",
         "plone.app.event",
-        "plone.app.i18n",
         "plone.app.layout",
         "plone.app.querystring",
         "plone.app.registry",

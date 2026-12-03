@@ -1,5 +1,5 @@
 from Acquisition import aq_inner
-from plone.app.i18n.locales.browser.selector import LanguageSelector
+from plone.app.layout.viewlets.common import LanguageSelectorViewlet as LanguageSelector
 from plone.app.multilingual.browser.selector import LanguageSelectorViewlet
 from plone.app.multilingual.dx.interfaces import ILanguageIndependentField
 from plone.app.multilingual.interfaces import IMultiLanguageExtraOptionsSchema
